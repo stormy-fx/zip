@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.midx_cache/
+logs/
+runtime/qemu/
+runtime/python/
+runtime/glibc/
+runtime/libc6/
+runtime/libgcc/
+runtime/shim/
